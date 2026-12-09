@@ -35,3 +35,6 @@ compose.override.yaml
 # frontmatter
 .frontmatter/*
 !.frontmatter/database
+
+# internal writing notes (sandpit — outside src/content/, never routed)
+notes/
